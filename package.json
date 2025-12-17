@@ -1,0 +1,42 @@
+{
+  "name": "@org/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "run": "npx nx run app:dev",
+    "build": "npx nx run app:build",
+    "lint": "npx nx run-many --all --skip-nx-cache --targets=lint,typecheck --parallel",
+    "knip": "knip",
+    "prettier": "prettier -w ."
+  },
+  "private": true,
+  "devDependencies": {
+    "@nx/js": "22.2.7",
+    "@nx/react": "^22.2.7",
+    "@nx/vite": "22.2.7",
+    "@swc-node/register": "~1.9.1",
+    "@swc/core": "~1.5.7",
+    "@types/node": "^20.19.27",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "@vitest/ui": "^4.0.0",
+    "jiti": "2.4.2",
+    "jsdom": "~22.1.0",
+    "knip": "^5.75.1",
+    "nx": "22.2.7",
+    "prettier": "^2.6.2",
+    "tslib": "^2.3.0",
+    "typescript": "~5.9.2",
+    "vite": "^7.0.0",
+    "vitest": "^4.0.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
